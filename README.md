@@ -1,25 +1,29 @@
-# Nithin's Portfolio
+# Nithin Chary — Portfolio
 
-A personal portfolio built with React + Vite to showcase software engineering, AI/ML skills, projects, and learning journey.
+A personal portfolio built with HTML, CSS, JavaScript and Vite.
 
 ## Run locally
+
 ```bash
 npm install
 npm run dev
 ```
 
 ## Build
+
 ```bash
 npm run build
 ```
 
-## Tech stack
-React · Vite · Lucide · Custom CSS
+## Stack
+- HTML5
+- CSS3 (responsive layout and custom visuals)
+- Vanilla JavaScript
+- Vite
+- Lucide icons
 
 ## Personalization checklist
-- [ ] Add real email address
-- [ ] Add resume PDF and connect Resume button
-- [ ] Confirm all project URLs
-- [ ] Add LinkedIn profile URL
-- [ ] Add demos/screenshots
-- [ ] Deploy to Vercel or GitHub Pages
+- [ ] Add `profile.jpg` to the project root
+- [ ] Replace placeholder email and LinkedIn URL
+- [ ] Verify project links
+- [ ] Add resume PDF
