@@ -1,29 +1,34 @@
-# Nithin Chary — Portfolio
+# K Nithin Chary — Portfolio
 
-A personal portfolio built with HTML, CSS, JavaScript and Vite.
+A responsive personal portfolio built with **HTML, CSS, and vanilla JavaScript**. No framework or build step is required.
 
 ## Run locally
 
-```bash
-npm install
-npm run dev
-```
+Open `index.html` directly in a browser, or serve the folder with any static server.
 
-## Build
+For example, using Python:
 
 ```bash
-npm run build
+python -m http.server 8000
 ```
+
+Then visit http://localhost:8000.
 
 ## Stack
-- HTML5
-- CSS3 (responsive layout and custom visuals)
-- Vanilla JavaScript
-- Vite
-- Lucide icons
 
-## Personalization checklist
-- [ ] Add `profile.jpg` to the project root
-- [ ] Replace placeholder email and LinkedIn URL
-- [ ] Verify project links
+- HTML5
+- CSS3 (responsive layout, custom project illustrations)
+- Vanilla JavaScript (navigation and reveal effects)
+- Lucide icons (CDN)
+
+## Deployment
+
+The repository is configured for GitHub Pages deployment through GitHub Actions. Enable **GitHub Actions** under repository Settings → Pages, then pushes to `main` deploy automatically.
+
+## Final personalization
+
+- [ ] Add profile photo as `profile.jpg` at the repository root
+- [ ] Add actual LinkedIn URL
+- [ ] Add professional email
 - [ ] Add resume PDF
+- [ ] Review project descriptions and repository links
